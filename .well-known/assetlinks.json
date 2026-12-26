@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nezartaskin.twa",
+        "sha256_cert_fingerprints": ["77:DF:B2:DE:DA:8C:25:48:7E:06:D5:AC:A7:6B:69:25:03:28:1A:A3:9C:E9:18:7A:55:35:82:6F:C1:A5:42:86"]
+      }
+    }]
